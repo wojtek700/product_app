@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Spaghetti Bolognese",
+    "price": 35.0,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Spaghetti_Bolognese_mit_Parmesan_oder_Grana_Padano.jpg/800px-Spaghetti_Bolognese_mit_Parmesan_oder_Grana_Padano.jpg",
+    "description": "Spaghetti Bolognese to popularne danie składające się z makaronu spaghetti i gęstego sosu mięsnego na bazie pomidorów, cebuli, marchewki, selera i mielonego mięsa (najczęściej wołowego). Sos długo się dusi, dzięki czemu ma bogaty smak. Całość podaje się z tartym parmezanem."
+  },
+  {
+    "id": 2,
+    "name": "Tosty hawajskie",
+    "price": 15.0,
+    "imageUrl": "https://cdn.pixabay.com/photo/2018/07/11/21/51/toast-3532016_1280.jpg",
+    "description": "Tosty hawajskie to szybkie danie z pieczywa tostowego, szynki, plastra ananasa i sera żółtego. Całość zapieka się w piekarniku lub opiekaczu, aż ser się roztopi i lekko zrumieni. To słodko-słona przekąska inspirowana smakami tropikalnymi."
+  },
+    
+   {
+    "id": 3,
+    "name": "Hamburger klasyczny",
+    "price": 40.0,
+    "imageUrl": "https://cdn.pixabay.com/photo/2014/10/23/18/05/burger-500054_1280.jpg",
+    "description": "Hamburger klasyczny to kanapka z grillowanym kotletem wołowym, podawana w bułce z dodatkiem sałaty, pomidora, cebuli, ogórka i sosów, najczęściej ketchupu i musztardy. To proste i sycące danie, popularne na całym świecie."
+    },
+    {
+    "id": 4,
+    "name": "Mus pomarańczowy",
+    "price": 25.0,
+    "imageUrl": "https://cdn.pixabay.com/photo/2017/05/01/05/18/pastry-2274750_1280.jpg",
+    "description": "Mus pomarańczowy to lekki, puszysty deser o intensywnym smaku świeżych pomarańczy. Przygotowywany jest z soku pomarańczowego, żelatyny lub jajek, śmietanki i cukru. Idealny na orzeźwiające zakończenie posiłku."
+    },
+    {
+    "id": 5,
+    "name": "Sałatka z grillowanym łososiem",
+    "price": 60.0,
+    "imageUrl": "https://cdn.pixabay.com/photo/2016/10/25/13/29/smoked-salmon-salad-1768890_1280.jpg",
+    "description": "Sałatka z grillowanym łososiem to lekkie danie składające się z mieszanki świeżych warzyw, takich jak sałata, pomidory, ogórek i czerwona cebula, z dodatkiem kawałków soczystego, grillowanego łososia. Całość często podawana jest z sosem winegret lub cytrynowym dressingiem."
+    },
+    {
+    "id": 6,
+    "name": "Naleśniki",
+    "price": 25.0,
+    "imageUrl": "https://cdn.pixabay.com/photo/2018/07/10/21/23/pancake-3529653_1280.jpg",
+    "description": "Naleśniki to cienkie placki z ciasta z mleka, jajek i mąki, smażone na patelni. Można je podawać na słodko – z owocami, dżemem lub serem – albo na słono, np. z mięsem czy warzywami."
+    },
+    {
+    "id": 7,
+    "name": "Kurczak Curry",
+    "price": 40.0,
+    "imageUrl": "https://cdn.pixabay.com/photo/2018/06/18/16/05/indian-food-3482749_1280.jpg",
+    "description": "Kurczak curry to aromatyczne danie z kawałków kurczaka duszonych w sosie z przypraw curry, cebuli, czosnku, imbiru i mleka kokosowego lub śmietanki. Pochodzi z kuchni indyjskiej i idealnie smakuje z ryżem."
+    },
+    {
+    "id": 8,
+    "name": "Suflet czekoladowy",
+    "price": 20.0,
+    "imageUrl": "https://cdn.pixabay.com/photo/2014/08/07/21/07/souffle-412785_1280.jpg",
+    "description": "Suflet czekoladowy to lekki, puszysty deser z gorzkiej czekolady, jajek i cukru, pieczony do momentu, aż wierzch się zetnie, a środek pozostanie lekko płynny. Podawany na ciepło, często z lodami lub owocami."
+    },
+    {
+    "id": 9,
+    "name": "Sałatka szparagowa",
+    "price": 40.0,
+    "imageUrl": "https://cdn.pixabay.com/photo/2018/04/09/18/26/asparagus-3304997_1280.jpg",
+    "description": "Sałatka szparagowa to lekka i świeża potrawa z gotowanych lub grillowanych szparagów, często z dodatkiem pomidorków, jajka, sera feta lub parmezanu, polana sosem winegret. Idealna na wiosenny posiłek."
+    }, 
+    {
+    "id": 10,
+    "name": "Kotlet schabowy",
+    "price": 30.0,
+    "imageUrl": "https://cdn.pixabay.com/photo/2018/03/31/19/29/schnitzel-3279045_1280.jpg",
+    "description": "Kotlet schabowy to klasyczne danie kuchni polskiej, przygotowywane z rozbitego na cienko plastra schabu wieprzowego, obtoczonego w mące, jajku i bułce tartej, a następnie usmażonego na złoty kolor. Jest to bardzo popularny i lubiany obiad, często podawany z ziemniakami i różnymi surówkami. "
+    }
+    
+]
